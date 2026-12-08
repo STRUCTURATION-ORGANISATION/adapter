@@ -1,0 +1,18 @@
+package ExempleModifié;
+
+public class Carre implements Icarre {
+    private float cote;
+
+    public Carre(float cote) {
+        this.cote = cote;
+    }
+
+    public float aire() {
+        return cote * cote;
+    }
+
+    public float perimetre() {
+        return 4 * cote;
+    }
+
+}
